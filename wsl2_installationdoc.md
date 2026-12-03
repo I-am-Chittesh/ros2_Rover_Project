@@ -11,3 +11,9 @@ wsl --install --no-distribution
 ```
 2. Reboot advised if instant reboot not supported
 
+3. Update WSL and install the required distro
+```
+wsl --update
+wsl --set-default-version 2
+wsl --version
+```
