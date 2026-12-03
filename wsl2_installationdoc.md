@@ -1,4 +1,4 @@
-# WSL2 Installation guide for VS Code
+   # WSL2 Installation guide for VS Code
 
 ---
 ### Last updated: 2nd Dec 2026
