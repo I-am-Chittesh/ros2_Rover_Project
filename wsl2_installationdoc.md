@@ -17,3 +17,5 @@ wsl --update
 wsl --set-default-version 2
 wsl --version
 ```
+
+Always go with the most recent LTS when picking distros.
