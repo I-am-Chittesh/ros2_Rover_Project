@@ -14,4 +14,8 @@ wsl --install Ubuntu-24.04 --location <location>
 wsl -l -v
 dir <location>
 ```
+If you have multiple distros use the set default command.
+```
+wsl --set-default <version>
+```
 
