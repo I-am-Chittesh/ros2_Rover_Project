@@ -18,4 +18,9 @@ If you have multiple distros use the set default command.
 ```
 wsl --set-default <version>
 ```
+4. Finally run update and upgrade
+```
+sudo apt update && sudo apt upgrade
+```
+
 
